@@ -51,8 +51,8 @@ if (USUARIO == 'eukn') {
 
     let btnConfirmar = document.querySelector('#btnConfirmar')
     btnConfirmar.onclick = async ()=> {
-      let nome = document.querySelector('.nome').value.trim()
-      let senha = document.querySelector('.senha').value.trim()
+      let nome = document.querySelector('.nome').value.trim().toLowerCase()
+      let senha = document.querySelector('.senha').value.trim().toLowerCase()
 
       if (!nome) {
         alerta('Preencha o nome!')
