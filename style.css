@@ -58,7 +58,7 @@ nav {
     display: flex; 
     gap: 6px; 
     align-items: center; 
-    justify-content: flex-start;
+    justify-content: space-between;
     position: fixed;
     top: 0;
     left: 0;
@@ -144,8 +144,8 @@ button {
     padding: 0 16px;
     border: none;
     color: #ffffff;
+    
     background: #475569;
-    font-weight: 500;
     box-shadow: 0 2px 4px rgba(71, 85, 105, 0.2);
     transition: all 0.2s ease;
     justify-content: center;
@@ -328,8 +328,7 @@ tbody tr:hover {
     display: flex; 
     align-items: center; 
     justify-content: space-between; 
-    padding: 16px 20px;
-    border-bottom: 1px solid #cbd5e1; }
+    padding: 10px 20px 0px; }
 .headModal h1 {
     color: #0f172a;
     display: flex; 
@@ -517,15 +516,14 @@ tbody tr:hover {
     align-items: center; 
     justify-content: flex-start;
     width: 100%;
-    min-height: 60px;
-    padding: 14px;
+    min-height: 45px;
+    padding: 8px;
     cursor: pointer;
     background: #f1f5f9;
     border-radius: 14px;
     border: 1px solid #cbd5e1; 
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02); 
     transition: all 0.2s ease; 
-    font-weight: 500;
     color: #1e293b; }
 
 .nota:hover {
